@@ -4,7 +4,9 @@
 I wanted to convert the list of numbers to a dictionary where the values are simply the count of the number of occurrences of the key in the list. For example:
 
 ```json
-[1, 2, 3, 2, 2, 2, 5] ---> {1: 1, 2: 4, 3: 1, 5: 1}
+[1, 2, 3, 2, 2, 2, 5]
+// Convert to
+{1: 1, 2: 4, 3: 1, 5: 1}
 ```
 
 Fortunately, python has a collection that does exactly that: `Counter`
