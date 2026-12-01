@@ -35,7 +35,7 @@ This is really trivial now that I have the data in the format that I want. using
 
 # Results
 
-|              | Exec. Time (ms) - Python 3.14 | Exec. Time (ms) - PyPy 3.11 |
+|              | Exec. Time (ms) - Python 3.14 | Exec. Time (ms) - PyPy 3.12 |
 |--------------|------------------------------:|----------------------------:|
 | **Get Data** |                        0.492 |                       0.309 |
 | **Part One** |                         0.045 |                       0.011 |

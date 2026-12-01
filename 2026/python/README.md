@@ -8,7 +8,7 @@ breakdown of how long each part of my total Advent of Code takes.
 
 For the below, I ran each part individually and then everything together.
 
-|              | Exec. Time (ms) - Python 3.14 | Exec. Time (ms) - PyPy 3.11 |
+|              | Exec. Time (ms) - Python 3.14 | Exec. Time (ms) - PyPy 3.12 |
 |--------------|------------------------------:|----------------------------:|
 | **Get Data** |                      TODO |                    TODO |
 | **Part One** |                       TODO |                     TODO |
@@ -19,10 +19,10 @@ For the below, I ran each part individually and then everything together.
 
 ## System Details
 
-* Python 3.13 and PyPy 3.11
+* Python 3.14 and PyPy 3.12
 * Intel(R) Core(TM) Ultra 9 275HX @ 2.70GHz
-	* 4 Cores
-   * 8 Processors
+	* 24 Cores
+    * 24 Processors
 * 32 GB Available memory (5600 MHz SODIMM)
 * SAMSUNG MZAL81T0HFLB-00BL2 SSD
 
