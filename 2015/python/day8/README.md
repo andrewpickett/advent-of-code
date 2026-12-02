@@ -50,7 +50,7 @@ $\Theta(n)$ because we read each line in the file.
 | **Part Two** |                         0.032 |                       0.011 |
 | **TOTAL**    |                     **0.173** |                   **0.121** |
 
-** *Ran each part 1000 times and averaged the run times to get final execution time*
+** *Ran each part 20000 times and averaged the run times to get final execution time*
 
 #### Time Complexity
 
