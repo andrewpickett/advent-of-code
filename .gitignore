@@ -19,3 +19,5 @@ sample*.txt
 sample*.js
 
 **/template/*
+
+**/.venv*/*

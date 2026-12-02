@@ -3,6 +3,10 @@
 
 I decided to just read the input as one giant string, since I'll just traverse over each character.
 
+#### Time Complexity
+
+TODO
+
 ### Part 1
 > _How many houses receive at least one present?_
 
@@ -20,6 +24,10 @@ Once those were in place, it was just a matter of iterate over all characters in
 keeping track of the current position. Whenever you move, add that new position to a `set()`, and in the end, you have
 the total number of positions visited.
 
+#### Time Complexity
+
+TODO
+
 ### Part 2
 > _This year, how many houses receive at least one present?_
 
@@ -29,7 +37,19 @@ which mover is being used is all that's needed to make this one work.
 
 # Results
 
-|              | Exec. Time (ms) |
-|--------------|----------------:|
-| **Part One** |               5 |
-| **Part Two** |               7 |
+|              | Exec. Time (ms) - Python 3.14 | Exec. Time (ms) - PyPy 3.12 |
+|--------------|------------------------------:|----------------------------:|
+| **Get Data** |                         0.020 |                       0.026 |
+| **Part One** |                         1.242 |                       0.642 |
+| **Part Two** |                         1.341 |                       0.667 |
+| **TOTAL**    |                     **2.603** |                   **1.335** |
+
+** *Ran each part 20,000 times and averaged the run times to get final execution time*
+
+#### Time Complexity
+
+TODO
+
+#### Possible Improvements
+
+TODO

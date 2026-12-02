@@ -44,7 +44,7 @@ so it does run a little bit slower.
 
 #### Time Complexity
 
-The entire time complexity for all parts together is $/Theta(n)$ where $n$ is the length of the input.
+The entire time complexity for all parts together is $\Theta(n)$ where $n$ is the length of the input.
 
 #### Possible Improvements
 

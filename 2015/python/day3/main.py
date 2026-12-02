@@ -8,8 +8,8 @@ DIRS = {
 }
 
 
-def get_data(filename):
-	return open(filename).readline().strip()
+def get_data(f):
+	return f.readline().strip()
 
 
 def run_santas(d, santa_pos):
