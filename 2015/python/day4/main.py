@@ -2,8 +2,8 @@ from utils.timers import run_with_timer, get_data_with_timer
 import hashlib
 
 
-def get_data(filename):
-	return open(filename).readline().strip()
+def get_data(f):
+	return f.readline().strip()
 
 
 def part_one(d):
@@ -16,8 +16,13 @@ def part_two(d):
 
 def find_hash(d, num_zeroes):
 	zs = "0" * num_zeroes
-	i = 1
-	while not zs == hashlib.md5((d + str(i)).encode('UTF-8')).hexdigest()[:num_zeroes]:
+	i = 0
+	dbytes = d.encode('utf-8')
+
+	while True:
+		h = hashlib.md5(dbytes + str(i).encode('utf-8')).hexdigest()
+		if h.startswith(zs):
+			break
 		i += 1
 	return i
 
