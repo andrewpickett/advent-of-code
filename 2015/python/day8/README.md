@@ -54,7 +54,7 @@ $\Theta(n)$ because we read each line in the file.
 
 #### Time Complexity
 
-$\Theta(mn)$...I think it's pretty obvious from the above.
+$\mathcal{O}(mn)$...I think it's pretty obvious from the above.
 
 #### Possible Improvements
 
