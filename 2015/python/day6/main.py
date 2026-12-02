@@ -2,43 +2,49 @@ from utils.timers import run_with_timer, get_data_with_timer
 
 
 def get_data(f):
-	return [x.strip() for x in f.readlines()]
+	return [{
+		'i':'on' if 'turn on' in x.strip() else ('off' if 'turn off' in x.strip() else 'toggle'),
+		's':tuple(map(int, x.strip().split(' ')[1 if 'toggle' in x else 2].split(','))),
+		'e':tuple(map(int, x.strip().split(' ')[3 if 'toggle' in x else 4].split(',')))
+	} for x in f.readlines()]
 
 
-def get_coords(instruction):
-	idx = 1 if 'toggle' in instruction else 2
-	return tuple(map(int, instruction.split(' ')[idx].split(','))), tuple(map(int, instruction.split(' ')[idx+2].split(',')))
-
-
-def build_grid(d, pop_func):
-	grid = [[0 for _ in range(1000)] for _ in range(1000)]
+def build_grid(d, op_func):
+	grid = [0] * 1_000_000
 	for instruction in d:
-		start_coord, end_coord = get_coords(instruction)
-		for i in range(start_coord[0], end_coord[0]+1):
-			for j in range(start_coord[1], end_coord[1]+1):
-				pop_func(grid, j, i, instruction)
+		x1, y1 = instruction['s']
+		x2, y2 = instruction['e']
+		width = x2 - x1 + 1
+		for y in range(y1, y2 + 1):
+			start = y * 1000 + x1
+			grid[start : start + width] = op_func(grid, start, width, instruction['i'])
 	return grid
 
 
-def set_grid_val1(grid, j, i, instruction):
-	grid[j][i] = 0 if 'turn off' in instruction else (1 if 'turn on' in instruction else (0 if grid[j][i] else 1))
+def set_grid_val1(grid, start, width, ins):
+	if 'on' == ins:
+		return [1] * width
+	elif 'off' in ins:
+		return [0] * width
+	else:
+		return [1 - val for val in grid[start : start + width]]
 
 
-def set_grid_val2(grid, j, i, instruction):
-	delta = -1 if 'turn off' in instruction and grid[j][i] > 0 else 0
-	grid[j][i] += delta if 'turn off' in instruction else (1 if 'turn on' in instruction else 2)
+def set_grid_val2(grid, start, width, ins):
+	if 'on' == ins:
+		return [val + 1 for val in grid[start : start + width]]
+	elif 'off' == ins:
+		return [val - 1 if val > 0 else 0 for val in grid[start : start + width]]
+	else:
+		return [val + 2 for val in grid[start : start + width]]
 
 
 def part_one(d):
-	return sum(row.count(1) for row in build_grid(d, set_grid_val1))
+	return build_grid(d, set_grid_val1).count(1)
 
 
 def part_two(d):
-	total_brightness = 0
-	for row in build_grid(d, set_grid_val2):
-		for i in row:
-			total_brightness += i
-	return total_brightness
+	return sum(build_grid(d, set_grid_val2))
 
 
 def main(f="input.txt"):
