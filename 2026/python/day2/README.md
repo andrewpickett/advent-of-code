@@ -27,11 +27,11 @@ So the only "hard" part here is creating that new input string. I just told it m
 
 #### Time Complexity
 
-This time complexity is a little more nuanced, but in the end, it still comes out to $\Theta{O}(n)$ where $n$ is the length of the input.
+This time complexity is a little more nuanced, but in the end, it still comes out to $\Theta(n)$ where $n$ is the length of the input.
 
-This is because the way I am implementing it, specifically using x*d.count(x) to duplicate the strings, is actually the fastest way to do this in Python, because it uses the underlying C level code within Python. Since the length of COLORS never changes, it's constant time...therefore, the building of the string is $\Theta{O}(n)$, and then I have to do the same walk through each character of the input as in part 1, which is $\Theta(n)$...
+This is because the way I am implementing it, specifically using x*d.count(x) to duplicate the strings, is actually the fastest way to do this in Python, because it uses the underlying C level code within Python. Since the length of COLORS never changes, it's constant time...therefore, the building of the string is $\Theta(n)$, and then I have to do the same walk through each character of the input as in part 1, which is $\Theta(n)$...
 
-Therefore, the total complexity would be $\Theta{O}(n)$.
+Therefore, the total complexity would be $\Theta(n)$.
 
 # Results
 
