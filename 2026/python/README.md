@@ -10,10 +10,10 @@ For the below, I ran each part individually and then everything together.
 
 |              | Exec. Time (ms) - Python 3.14 | Exec. Time (ms) - PyPy 3.12 |
 |--------------|------------------------------:|----------------------------:|
-| **Get Data** |                      TODO |                    TODO |
-| **Part One** |                       TODO |                     TODO |
-| **Part Two** |                    TODO |                    TODO |
-| **TOTAL**    |                  *TODO* |                  *TODO* |
+| **Get Data** |                      0.175 |                    0.275 |
+| **Part One** |                       0.230 |                     0.021 |
+| **Part Two** |                    0.209 |                    0.026 |
+| **TOTAL**    |                  **0.614** |                  **0.322** |
 
 ** *Ran each part 100 times and averaged the run times to get final execution time*
 
