@@ -47,7 +47,7 @@ We're doing the exact same thing basically as part 1 -- which means the time com
 | **Part Two** |                         1.877 |                       0.738 |
 | **TOTAL**    |                     **2.982** |                   **1.446** |
 
-** *Ran each part 100 times and averaged the run times to get final execution time*
+** *Ran each part 20000 times and averaged the run times to get final execution time*
 
 #### Time Complexity
 
@@ -56,4 +56,3 @@ Total time complexity for this entire puzzle is going to be the worst case scena
 #### Possible Improvements
 
 I already made the improvements that I could think of.
-

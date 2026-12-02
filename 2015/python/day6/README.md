@@ -5,6 +5,10 @@ I read in each line of the input as an individual string with any whitespace rem
 
 I will then parse each line while processing them into tuples of coordinates, but that happens during the program execution...
 
+#### Time Complexity
+
+TODO
+
 ### Part 1
 > _After following the instructions, how many lights are lit?_
 
@@ -21,6 +25,10 @@ and set the value to 0. If it's "turn on" set it to 1. If it's "toggle" just swi
 It's not efficient in any capacity -- I imagine the "better" way to do this is to just keep a state or counter instead of
 actually manipulating a 2-d array, but it finishes in about 5 seconds as is, which is fine with me.
 
+#### Time Complexity
+
+TODO
+
 ### Part 2
 > _What is the total brightness of all lights combined after following Santa's instructions?_
 
@@ -28,9 +36,25 @@ Exactly the same as part 1, but change the behavior based on the command. So ins
 use the command to determine how much to change the value (1, -1, or 2). By just updating that function that checks the commands,
 the code worked as is. It's still super slow, but it works.
 
+#### Time Complexity
+
+TODO
+
 # Results
 
-|              | Exec. Time (ms) |
-|--------------|----------------:|
-| **Part One** |            5240 |
-| **Part Two** |            8167 |
+|              | Exec. Time (ms) - Python 3.14 | Exec. Time (ms) - PyPy 3.12 |
+|--------------|------------------------------:|----------------------------:|
+| **Get Data** |                         0.065 |                       0.140 |
+| **Part One** |                         1410.758 |                       454.572 |
+| **Part Two** |                         1939.567 |                       847.833 |
+| **TOTAL**    |                     **3350.390** |                   **1302.545** |
+
+** *Ran each part 100 times and averaged the run times to get final execution time*
+
+#### Time Complexity
+
+TODO
+
+#### Possible Improvements
+
+TODO
