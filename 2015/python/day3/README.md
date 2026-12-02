@@ -5,7 +5,7 @@ I decided to just read the input as one giant string, since I'll just traverse o
 
 #### Time Complexity
 
-TODO
+Reading a line from a file takes $\Theta(n)$ where $n$ is the length of the line.
 
 ### Part 1
 > _How many houses receive at least one present?_
@@ -26,7 +26,7 @@ the total number of positions visited.
 
 #### Time Complexity
 
-TODO
+We have to run through every character in the input and perform some action on it -- this means it's $\Theta(n)$ where $n$ is the length of the input.
 
 ### Part 2
 > _This year, how many houses receive at least one present?_
@@ -34,6 +34,10 @@ TODO
 Part two actually isn't much different than part 1. The only difference is that we have to keep track of 2 different "current
 positions" and alternate the movements between the two. So really, just make it in array of position tuples and a tracker for
 which mover is being used is all that's needed to make this one work.
+
+#### Time Complexity
+
+We again have to run through every character in the input and perform some action on it -- this means it's also $\Theta(n)$ where $n$ is the length of the input.
 
 # Results
 
@@ -48,8 +52,8 @@ which mover is being used is all that's needed to make this one work.
 
 #### Time Complexity
 
-TODO
+Total time complexity is just $\Theta(n)$ for this whole puzzle where $n$ is the length of the input string.
 
 #### Possible Improvements
 
-TODO
+I'm pretty happy with this. I'd love to get the total time for it below 1 ms, but it's not pressing. I'll have to think about any possible improvements.
