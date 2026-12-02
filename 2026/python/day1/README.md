@@ -15,7 +15,7 @@ So all I had to do was read in each of the lines as integers and then pass that 
 
 #### Time Complexity
 
-Reading each line of the file is $\mathcal{O}(n)$ time, and then initializing the `Counter` object is another $\mathcal{O}(n)$. Therefore, the overall time complexity would be $\mathcal{O}(n)$.
+Reading each line of the file is $\Theta(n)$ time, and then initializing the `Counter` object is another $\Theta(n)$. Therefore, the overall time complexity would be $\Theta(n)$.
 
 ### Part 1
 > _What do you get if you multiply together the three IDs which appear most often?_
@@ -24,7 +24,7 @@ This is really trivial now that I have the data in the format that I want. using
 
 #### Time Complexity
 
-`heapq.nlargest` has a time complexity of $\mathcal{O}(n \log k)$...so for this problem, since $k$ is always $3$, it ends up being $\mathcal{O}(n)$.
+`heapq.nlargest` has a time complexity of $\Theta(n \log k)$...so for this problem, since $k$ is always $3$, it ends up being $\Theta(n)$.
 
 ### Part 2
 > _What do you get if you multiply together the three IDs which appear least often?_
@@ -33,7 +33,7 @@ This is really trivial now that I have the data in the format that I want. using
 
 #### Time Complexity
 
-`heapq.nsmallest` also has a time complexity of $\mathcal{O}(n \log k)$...so for this problem it's also $\mathcal{O}(n)$.
+`heapq.nsmallest` also has a time complexity of $\Theta(n \log k)$...so for this problem it's also $\Theta(n)$.
 
 # Results
 
@@ -48,7 +48,7 @@ This is really trivial now that I have the data in the format that I want. using
 
 #### Time Complexity
 
-Total time complexity for this puzzle would be $\mathcal{O}(n)$
+Total time complexity for this puzzle would be $\Theta(n)$
 
 #### Possible Improvements
 

@@ -11,7 +11,7 @@ Reading the contents of a single line file is $\Theta(n)$ where $n$ is the lengt
 ### Part 1
 > _To what floor do the instructions take Santa?_
 
-Since `(` is `+1` floor and `)` is `-1` floor, just subtract the number of `)` from the number of `(` in the input
+Since `(` is `+1` floor and `)` is `-1` floor, just subtract the number of `)` from the number of `(` in the input,
 and it will give you the resulting floor.
 
 #### Time Complexity
@@ -33,18 +33,18 @@ so it does run a little bit slower.
 
 # Results
 
-|              | Exec. Time (ms) - Python 3.13 | Exec. Time (ms) - PyPy 3.11 |
+|              | Exec. Time (ms) - Python 3.14 | Exec. Time (ms) - PyPy 3.12 |
 |--------------|------------------------------:|----------------------------:|
-| **Get Data** |                         0.052 |                       0.050 |
-| **Part One** |                         0.068 |                       0.013 |
-| **Part Two** |                         0.350 |                       0.034 |
-| **TOTAL**    |                     **0.470** |                   **0.097** |
+| **Get Data** |                         0.020 |                       0.012 |
+| **Part One** |                         0.006 |                       0.007 |
+| **Part Two** |                         0.068 |                       0.012 |
+| **TOTAL**    |                     **0.094** |                   **0.031** |
 
 ** *Ran each part 20,000 times and averaged the run times to get final execution time*
 
 #### Time Complexity
 
-The entire time complexity for all parts together is $O(4n)$ where $n$ is the length of the input.
+The entire time complexity for all parts together is $/Theta(n)$ where $n$ is the length of the input.
 
 #### Possible Improvements
 

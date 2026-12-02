@@ -6,11 +6,11 @@ def get_data(f):
 
 
 def part_one(d):
-	return sum(2*i[0]*i[1] + 2*i[0]*i[2] + 2*i[1]*i[2] + min(i[0]*i[1], i[0]*i[2], i[1]*i[2]) for i in d)
+	return sum(2*i[0]*i[1] + 2*i[0]*i[2] + 2*i[1]*i[2] + int(min(i[0]*i[1], i[0]*i[2], i[1]*i[2])) for i in d)
 
 
 def part_two(d):
-	return sum(2*min(i[0]+i[1], i[0]+i[2], i[1]+i[2]) + (i[0]*i[1]*i[2]) for i in d)
+	return sum(2 * int(min(i[0]+i[1], i[0]+i[2], i[1]+i[2])) + (i[0]*i[1]*i[2]) for i in d)
 
 
 def main(f="input.txt"):

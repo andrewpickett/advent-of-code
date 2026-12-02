@@ -16,6 +16,15 @@ breakdown of how long each part of my total Advent of Code takes.
 
 For the below, I ran each part individually and then everything together. I did this 10 times and averaged the times.
 
+|              | Exec. Time (ms) - Python 3.14 | Exec. Time (ms) - PyPy 3.12 |
+|--------------|------------------------------:|----------------------------:|
+| **Get Data** |                      TODO |                    TODO |
+| **Part One** |                       TODO |                     TODO |
+| **Part Two** |                    TODO |                    TODO |
+| **TOTAL**    |                  *TODO* |                  *TODO* |
+
+** *Ran each part 100 times and averaged the run times to get final execution time*
+
 |              | Total Exec. Time (ms) |
 |--------------|----------------------:|
 | **Get Data** |                  2754 |
