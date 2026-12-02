@@ -1,8 +1,8 @@
 from utils.timers import run_with_timer, get_data_with_timer
 
 
-def get_data(filename):
-	return [x.strip() for x in open(filename).readlines()]
+def get_data(f):
+	return {'p1':0, 'd':[x.strip() for x in f.readlines()]}
 
 
 def operand(op, signals):
@@ -17,7 +17,7 @@ def validate_operands(lhs, signals):
 
 
 def run_instruction_book(d, signals):
-	completed_ins = []
+	completed_ins = set()
 	while len(completed_ins) < len(d):
 		for x in d:
 			if x not in completed_ins:
@@ -25,7 +25,7 @@ def run_instruction_book(d, signals):
 				rhs = x.split(' -> ')[1]
 
 				if rhs in signals.keys():
-					completed_ins.append(x)
+					completed_ins.add(x)
 				elif validate_operands(lhs, signals):
 					if len(lhs) == 1:
 						signals[rhs] = operand(lhs[0], signals)
@@ -39,24 +39,24 @@ def run_instruction_book(d, signals):
 						signals[rhs] = operand(lhs[0], signals) << int(lhs[2])
 					elif 'RSHIFT' in lhs:
 						signals[rhs] = operand(lhs[0], signals) >> int(lhs[2])
-					completed_ins.append(x)
+					completed_ins.add(x)
 
 
 def part_one(d):
 	signals = {}
-	run_instruction_book(d, signals)
+	run_instruction_book(d['d'], signals)
 	return signals['a']
 
 
 def part_two(d):
-	signals = {'b': part_one(d)}
-	run_instruction_book(d, signals)
+	signals = {'b': d['p1']}
+	run_instruction_book(d['d'], signals)
 	return signals['a']
 
 
 def main(f="input.txt"):
 	data = get_data_with_timer(get_data, f)
-	run_with_timer(part_one, data)
+	data['p1'] = run_with_timer(part_one, data)
 	run_with_timer(part_two, data)
 
 
