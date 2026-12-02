@@ -29,7 +29,9 @@ with a single list comprehension...which is awesome.
 I initialize a 1,000,000 element array of `0`s and then iterate over each instruction and use Python slices to replace whole sections of the array.
 This drastically helped the speed and complexity of the code, bringing the run time down by multiple orders of magnitude! I'm leaving
 my original writeup here because it gives insight into the steps I took to solve this.
+
 ---
+
 Ah, the first puzzle where creating the data structure and parsing the input is the most difficult part. I decided to just
 implement this one exactly as described: create a 1000x1000 2-d array initialized to `0` and then run through all of the
 instructions one by one changing the values in the grid.
