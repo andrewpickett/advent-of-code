@@ -3,11 +3,11 @@
 
 I read in the data as a list of tuples, where each tuple is a single line from the input file. Example end result of
 input is
-```
+```python
 [
-	(1, 2, 3),
-	(4, 5, 6),
-	...
+  (1, 2, 3),
+  (4, 5, 6),
+  ...
 ]
 ```
 This allows me to just manipulate numbers easily as I go through the puzzle.

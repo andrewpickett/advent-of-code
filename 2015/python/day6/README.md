@@ -5,7 +5,7 @@ In order to speed up my algorithm, I decided to put a little bit more work in th
 of the other parts of the problem. Basically, I iterate over each instruction in the file and create a simple object that
 stores the instruction type, start coordinate, and end coordinate and saves those objects in a list:
 
-```json
+```python
 [
   {
     "i": "on",
