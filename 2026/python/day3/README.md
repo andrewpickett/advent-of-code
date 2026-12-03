@@ -71,7 +71,7 @@ If we find any trees in those `X` points, then we do the same basic idea as part
 
 #### Time Complexity
 
-Now, since we aren't actually checking every point in the grid, we're only checking points that we know are TREES, we're not actually checking every space in the area marked `X`...just the subset that contains trees. Unfortunately, we again have to assume that worst case scenario every point is a tree. This is where the complexity is...well...not good. It ends up being $\mathcal{O}(n^4)$...which is horrendous! This is because we're already iterating over every tree ( $n^2$ ), and then for each tree found, we have to check every point to the right and below it...which is another $n^2$ points!
+Now, since we aren't actually checking every point in the grid, we're only checking points that we know are TREES, we're not actually checking every space in the area marked `X`...just the subset that contains trees. This means in practice, the time complexity would be $\Theta(t^2)$ where $t$ is the number of trees. Unfortunately, we again have to assume that worst case scenario every point is a tree. This is where the complexity is...well...not good. It ends up being $\mathcal{O}(n^4)$...which is horrendous! This is because we're already iterating over every tree (which could be $n^2$), and then for each tree found, we have to check every point to the right and below it...which is another $n^2$ points! So in worst case scenario, our complexity is $\Theta(t^2)$ `==` $\mathcal{O}(n^4)$
 
 So...yeah...this is NOT optimal, and I want to come back and figure something out...
 
@@ -79,12 +79,12 @@ So...yeah...this is NOT optimal, and I want to come back and figure something ou
 
 |              | Exec. Time (ms) - Python 3.14 | Exec. Time (ms) - PyPy 3.12 |
 |--------------|------------------------------:|----------------------------:|
-| **Get Data** |                        6.775 |                       5.096 |
-| **Part One** |                         144.728 |                       17.322 |
-| **Part Two** |                         2123.844 |                       281.251 |
-| **TOTAL**    |                     **2275.347** |                   **303.669** |
+| **Get Data** |                        6.914 |                       3.985 |
+| **Part One** |                         87.345 |                       5.423 |
+| **Part Two** |                         173.330 |                       23.548 |
+| **TOTAL**    |                     **267.589** |                   **32.956** |
 
-** *Ran each part 10 times and averaged the run times to get final execution time*
+** *Ran each part 1000 times and averaged the run times to get final execution time*
 
 #### Time Complexity
 
