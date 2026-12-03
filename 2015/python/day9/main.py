@@ -1,9 +1,9 @@
 from utils.timers import run_with_timer, get_data_with_timer
 
 
-def get_data(filename):
+def get_data(f):
 	city_map = {}
-	for x in [y.strip() for y in open(filename).readlines()]:
+	for x in [y.strip() for y in f.readlines()]:
 		city_data = x.split(' = ')
 
 		cities = city_data[0].split(' to ')
