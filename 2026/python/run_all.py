@@ -13,7 +13,7 @@ import day10.main as d10
 import day11.main as d11
 import day12.main as d12
 
-days = [d3] #d1, d2, d3, d4, d5, d6, d7, d8, d9, d10, d11, d12]
+days = [d4] #d1, d2, d3, d4, d5, d6, d7, d8, d9, d10, d11, d12]
 
 
 def run_all(runs):

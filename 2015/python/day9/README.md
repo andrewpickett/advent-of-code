@@ -21,7 +21,7 @@ Whenever we add one one direction, we have to make sure to add it the other, so 
 
 #### Time Complexity
 
-TODO
+This part is $\Theta(n)$ where $n$ is the number of lines in the file since we read through each of them to build our map.
 
 ### Part 1
 > _What is the distance of the shortest route?_
