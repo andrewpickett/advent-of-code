@@ -60,7 +60,7 @@ Exactly the same as part 1, since it's the same algorithm...It ran quickly even 
 | **Get Data** |                        0.867 |                       1.091 |
 | **Part One** |                         6.213 |                       1.595 |
 | **Part Two** |                         84.181 |                       16.359 |
-| **TOTAL**    |                     **TODO** |                   **TODO** |
+| **TOTAL**    |                     **91.261** |                   **19.045** |
 
 ** *Ran each part 1,000 times and averaged the run times to get final execution time*
 
