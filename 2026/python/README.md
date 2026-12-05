@@ -10,10 +10,10 @@ For the below, I ran each part individually and then everything together.
 
 |              | Exec. Time (ms) - Python 3.14 | Exec. Time (ms) - PyPy 3.12 |
 |--------------|------------------------------:|----------------------------:|
-| **Get Data** |                      0.175 |                    0.275 |
-| **Part One** |                       0.230 |                     0.021 |
-| **Part Two** |                    0.209 |                    0.026 |
-| **TOTAL**    |                  **0.614** |                  **0.322** |
+| **Get Data** |                      7.974 |                    4.486 |
+| **Part One** |                       95.790 |                     6.832 |
+| **Part Two** |                   374.600 |                    61.727 |
+| **TOTAL**    |                  **478.364** |                  **73.045** |
 
 ** *Ran each part 100 times and averaged the run times to get final execution time*
 
@@ -22,7 +22,7 @@ For the below, I ran each part individually and then everything together.
 * Python 3.14 and PyPy 3.12
 * Intel(R) Core(TM) Ultra 9 275HX @ 2.70GHz
 	* 24 Cores
-    * 24 Processors
+    * 24 Processorsit st
 * 32 GB Available memory (5600 MHz SODIMM)
 * SAMSUNG MZAL81T0HFLB-00BL2 SSD
 
