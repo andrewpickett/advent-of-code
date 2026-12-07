@@ -20,24 +20,25 @@ def get_data(f):
 
 
 def traverse_map(city_map, start_city, visited_cities, is_min):
-	visited_cities.append(start_city)
+	visited_cities.add(start_city)
 
 	dist = float('inf') if is_min else float('-inf')
 	curr_dist = 0
 	for next_city in city_map[start_city]:
 		if next_city not in visited_cities:
-			curr_dist = city_map[start_city][next_city] + traverse_map(city_map, next_city, visited_cities.copy(), is_min)
+			curr_dist = city_map[start_city][next_city] + traverse_map(city_map, next_city, visited_cities, is_min)
 			if (is_min and curr_dist < dist) or (not is_min and curr_dist > dist):
 				dist = curr_dist
+	visited_cities.remove(start_city)
 	return dist if curr_dist > 0 else 0
 
 
 def part_one(d):
-	return min(traverse_map(d, start_city, [], True) for start_city in d)
+	return min(traverse_map(d, start_city, set(), True) for start_city in d)
 
 
 def part_two(d):
-	return max(traverse_map(d, start_city, [], False) for start_city in d)
+	return max(traverse_map(d, start_city, set(), False) for start_city in d)
 
 
 def main(f="input.txt"):

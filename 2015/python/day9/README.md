@@ -35,7 +35,10 @@ it was pretty simple to track.
 
 #### Time Complexity
 
-TODO
+This is doing a full map/path traversal on the input. So if we assume every city is connected to every other city, the total complexity
+ends up being $\mathcal{O}(n!)$ where $n$ is the number of cities in the input.
+
+Fortunately, we only have a relatively small number of cities in our input...if there were a lot, this approach would start crawling really fast.
 
 ### Part 2
 > _What is the distance of the longest route?_
@@ -44,23 +47,23 @@ TODO
 
 #### Time Complexity
 
-TODO
+Exactly the same as above: $\mathcal{O}(n!)$
 
 # Results
 
 |              | Exec. Time (ms) - Python 3.14 | Exec. Time (ms) - PyPy 3.12 |
 |--------------|------------------------------:|----------------------------:|
-| **Get Data** |                         0.095 |                       0.340 |
-| **Part One** |                         144.015 |                       60.975 |
-| **Part Two** |                         143.953 |                       59.639 |
-| **TOTAL**    |                     **288.063** |                   **120.954** |
+| **Get Data** |                         0.045 |                       0.070 |
+| **Part One** |                         48.367 |                       20.127 |
+| **Part Two** |                         58.724 |                       18.195 |
+| **TOTAL**    |                     **107.136** |                   **38.392** |
 
 ** *Ran each part 20000 times and averaged the run times to get final execution time*
 
 #### Time Complexity
 
-TODO
+Again: $\mathcal{O}(n!)$
 
 #### Possible Improvements
 
-TODO
+I could likely do some dynamic programming/memoization in order to help optimize this. I may do that when I come back around to it.
