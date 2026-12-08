@@ -69,12 +69,7 @@ B=(11,22)
 ```
 Which we then write in matrix form as:
 
-$\begin{bmatrix}
-A & B & C \\
--1 & 2 & -1 & 0 \\
-1 & 0 & -1 & (2,4) \\
-0 & 1 & 0 & (11,22)
-\end{bmatrix}$
+$`\begin{bmatrix} A & B & C \\ -1 & 2 & -1 & 0 \\ 1 & 0 & -1 & (2,4) \\ 0 & 1 & 0 & (11,22) \end{bmatrix}`$
 
 The basic gist of the algorithm is to reduce to row echelon form by performing simple operations on each row as a whole. You can multiply rows by scalars, add/subtract rows from other rows, and swap rows. The goal is to get only `1`s down the diagonals. So again, for this example:
 
@@ -90,6 +85,8 @@ The basic gist of the algorithm is to reduce to row echelon form by performing s
 | Subtract equation 3 from equation 1 | $`\begin{bmatrix} A & B & C \\ 1 & 0 & 0 & (12,24) \\ 0 & 1 & 0 & (11,22) \\ 0 & 0 & 1 & (10,20) \end{bmatrix}`$ |
 
 And there we have it! Reading that you can see that A = (12,24), B = (11,22), and C = (10,20)!! How cool is that?!
+
+_*Side note:* Getting those matrices to show up in a table cell within the markdown took me almost as long as this entire puzzle...stupid formatting..._
 
 Alright, so then it becomes the challenge of actually coding this algorithm. This is really ugly, but basically, I first just convert all of the input lines into equations that I can use. This ends up being essentially the left hand coefficients mapped to their variable and then the right hand x and y values.
 
