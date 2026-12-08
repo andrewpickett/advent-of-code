@@ -6,14 +6,12 @@ from utils.timers import run_with_timer, get_data_with_timer
 
 def get_data(f):
 	d = defaultdict(list)
-	equations = [] # (coeffs {name: Fraction}, rhs_x, rhs_y)
-	all_var = set()
+	equations = []
 	for x in f.readlines():
 		parts = x.strip().split(' ')
 		if "is at" in x:
 			c = parts[3].split(',')
 			d[parts[0]] = ['at', (int(c[0]), int(c[1]))]
-			all_var.add(parts[0])
 			equations.append(
 				(
 					{
@@ -26,8 +24,6 @@ def get_data(f):
 		elif "from" in x:
 			c = parts[2].split(',')
 			d[parts[0]] = ['from', (int(c[0]), int(c[1])), parts[4]]
-			all_var.add(parts[0])
-			all_var.add(parts[4])
 			equations.append(
 				(
 					{
@@ -40,9 +36,6 @@ def get_data(f):
 			)
 		elif "is between" in x:
 			d[parts[0]] = ['between', parts[3], parts[5]]
-			all_var.add(parts[0])
-			all_var.add(parts[3])
-			all_var.add(parts[5])
 			equations.append(
 				(
 					{
@@ -54,7 +47,7 @@ def get_data(f):
 					Fraction(0))
 			)
 
-	return {"d": d, "eq": equations, "vars": all_var, "target_node": "X"}
+	return {"d": d, "eq": equations, "target_node": "X"}
 
 
 def part_one(d):

@@ -1,11 +1,27 @@
 # Approach
 ### Data format
 
-TODO
+Ok, so this is kind of a hot mess because I kept trying things over and over and some things worked, but then I needed to change things, but I didn't want to break the old things, and so the data format ended up being pretty gross.
+
+Long story short, I read each line of the file and I parse it into instructions that I can simply read for part 1 (see approach below). This was great, but then after I came up with my approach for part 2 (see below), I needed to also save each instruction as an "equation". These equations are in the form of a `tuple` with this format:
+
+```text
+(
+    {
+        'label1': Fraction,     // This is a dictionary of all the coefficients of the variables for the matrix
+        'label2': Fraction,
+        ...
+    },
+    Fraction,                   // This is the 'x' coordinate for the equation result
+    Fraction                    // This is the 'y' coordinate for the equation result
+)
+```
+
+So I store those `tuple`s in the data dictionary along with the instructions I needed for part 1. I then added a target field to say which variable I need to search for at the end.
 
 #### Time Complexity
 
-TODO
+Should just be $\Theta(n)$ for $n$ being the number of instructions
 
 ### Part 1
 > _What are the coordinates of the SHOVEL?_
