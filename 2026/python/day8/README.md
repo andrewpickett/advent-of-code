@@ -16,7 +16,7 @@ However, after part 2, I went back and just rewrote it to use my code from part 
 
 #### Time Complexity
 
-TODO
+My original was $\mathcal{O}(n)$, but look at my analysis for part 2 for the updated complexity.
 
 ### Part 2
 > _What is the new password?_
