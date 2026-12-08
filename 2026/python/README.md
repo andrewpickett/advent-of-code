@@ -9,9 +9,9 @@ breakdown of how long each part of my total Advent of Code takes.
 For the below, I ran each part individually and then everything together.
 
 |              | Exec. Time (ms) - Python 3.14 | Exec. Time (ms) - PyPy 3.12 |
-|--------------|------------------------------:|----------------------------|
-| **Get Data** |                      11.039 |                       8.078|
-| **Part One** |                       98.264 |                       8.587|
+|--------------|------------------------------:|----------------------------:|
+| **Get Data** |                      11.039 |                       8.078 |
+| **Part One** |                       98.264 |                       8.587 |
 | **Part Two** |                   353.812 |                      77.626 |
 | **TOTAL**    |                  **463.115** |                  **94.291** |
 
