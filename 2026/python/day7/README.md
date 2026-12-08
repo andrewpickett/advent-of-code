@@ -78,6 +78,40 @@ A & B & C \\
 
 The basic gist of the algorithm is to reduce to row echelon form by performing simple operations on each row as a whole. You can multiply rows by scalars, add/subtract rows from other rows, and swap rows. The goal is to get only `1`s down the diagonals. So again, for this example:
 
+<table>
+  <thead>
+    <tr>
+      <th>Operation</th>
+      <th>Resulting Matrix</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td>Multiply equation 1 by $-1$</td><td>
+
+$$
+\begin{bmatrix}
+A & B & C & \\
+1 & -2 & 1 & (0,0) \\
+1 & 0 & -1 & (2,4) \\
+0 & 1 & 0 & (11,22)
+\end{bmatrix}
+$$
+
+</td></tr>
+    <tr><td>Subtract equation 1 from equation 2</td><td>
+
+$$
+\begin{bmatrix}
+A & B & C & \\
+1 & -2 & 1 & (0,0) \\
+0 & 2 & -2 & (2,4) \\
+0 & 1 & 0 & (11,22)
+\end{bmatrix}
+$$
+
+</td></tr>
+  </tbody>
+</table>
 
 | Operation | Resulting Matrix |
 | --- | --- |
