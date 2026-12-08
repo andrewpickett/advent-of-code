@@ -78,10 +78,11 @@ A & B & C \\
 
 The basic gist of the algorithm is to reduce to row echelon form by performing simple operations on each row as a whole. You can multiply rows by scalars, add/subtract rows from other rows, and swap rows. The goal is to get only `1`s down the diagonals. So again, for this example:
 
+
 | Operation | Resulting Matrix |
 | --- | --- |
-| Multiply equation 1 by $-1$| $\begin{bmatrix}A & B & C \\\\ 1 & -2 & 1 & (0,0) \\\\ 1 & 0 & -1 & (2,4) \\\\ 0 & 1 & 0 & (11,22)\end{bmatrix}$ |
-| Subtract equation 1 from equation 2 | $\begin{bmatrix}A & B & C \cr 1 & -2 & 1 & (0,0) \cr 0 & 2 & -2 & (2,4) \cr 0 & 1 & 0 & (11,22)\end{bmatrix}$ |
+| Multiply equation 1 by $-1$ | $\begin{bmatrix} A & B & C & \\ 1 & -2 & 1 & (0,0) \\ 1 & 0 & -1 & (2,4) \\ 0 & 1 & 0 & (11,22) \end{bmatrix}$ |
+| Subtract equation 1 from equation 2 | $\begin{bmatrix} A & B & C & \\ 1 & -2 & 1 & (0,0) \\ 0 & 2 & -2 & (2,4) \\ 0 & 1 & 0 & (11,22) \end{bmatrix}$ |
 | Swap equation 2 and 3 | $\begin{bmatrix}A & B & C \\\ 1 & -2 & 1 & (0,0) \\\ 0 & 1 & 0 & (11,22)\\\ 0 & 2 & -2 & (2,4)\end{bmatrix}$ |
 | Add 2*equation 2 to equation 1 | $\begin{bmatrix}A & B & C \\\ 1 & 0 & 1 & (22,44) \\\ 0 & 1 & 0 & (11,22) \\\ 0 & 2 & -2 & (2,4)\end{bmatrix}$ |
 | Multiply equation 3 by $\frac{1}{2}$ | $\begin{bmatrix}A & B & C \\\ 1 & 0 & 1 & (22,44) \\\ 0 & 1 & 0 & (11,22) \\\ 0 & 1 & -1 & (1,2)\end{bmatrix}$ |
