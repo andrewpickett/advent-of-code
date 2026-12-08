@@ -80,14 +80,14 @@ The basic gist of the algorithm is to reduce to row echelon form by performing s
 
 | Operation | Resulting Matrix |
 | --- | --- |
-| Multiply equation 1 by $-1$ | $\begin{bmatrix} A & B & C & \\\\ 1 & -2 & 1 & (0,0) \\\\ 1 & 0 & -1 & (2,4) \\\\ 0 & 1 & 0 & (11,22) \end{bmatrix}$ |
-| Subtract equation 1 from equation 2 | $\begin{bmatrix} A & B & C & \\\\ 1 & -2 & 1 & (0,0) \\\\ 0 & 2 & -2 & (2,4) \\\\ 0 & 1 & 0 & (11,22) \end{bmatrix}$ |
-| Swap equation 2 and 3 | $\begin{bmatrix}A & B & C \\\\ 1 & -2 & 1 & (0,0) \\\\ 0 & 1 & 0 & (11,22) \\\\ 0 & 2 & -2 & (2,4)\end{bmatrix}$ |
-| Add 2*equation 2 to equation 1 | $\begin{bmatrix}A & B & C \\\\ 1 & 0 & 1 & (22,44) \\\\ 0 & 1 & 0 & (11,22) \\\\ 0 & 2 & -2 & (2,4)\end{bmatrix}$ |
-| Multiply equation 3 by $\frac{1}{2}$ | $\begin{bmatrix}A & B & C \\\\ 1 & 0 & 1 & (22,44) \\\\ 0 & 1 & 0 & (11,22) \\\\ 0 & 1 & -1 & (1,2)\end{bmatrix}$ |
-| Subtract equation 2 from equaton 3 | $\begin{bmatrix}A & B & C \\\\ 1 & 0 & 1 & (22,44) \\\\ 0 & 1 & 0 & (11,22) \\\\ 0 & 0 & -1 & (-10,-20)\end{bmatrix}$ |
-| Multiply equation 3 by $-1$ | $\begin{bmatrix}A & B & C \\\\ 1 & 0 & 1 & (22,44) \\\\ 0 & 1 & 0 & (11,22) \\\\ 0 & 0 & 1 & (10,20)\end{bmatrix}$ |
-| Subtract equation 3 from equation 1 | $\begin{bmatrix}A & B & C \\\\ 1 & 0 & 0 & (12,24) \\\\ 0 & 1 & 0 & (11,22) \\\\ 0 & 0 & 1 & (10,20)\end{bmatrix}$ |
+| Multiply equation 1 by $-1$ | $\\begin{bmatrix} A & B & C & \\\\ 1 & -2 & 1 & (0,0) \\\\ 1 & 0 & -1 & (2,4) \\\\ 0 & 1 & 0 & (11,22) \\end{bmatrix}$ |
+| Subtract equation 1 from equation 2 | $\\begin{bmatrix} A & B & C & \\\\ 1 & -2 & 1 & (0,0) \\\\ 0 & 2 & -2 & (2,4) \\\\ 0 & 1 & 0 & (11,22) \\end{bmatrix}$ |
+| Swap equation 2 and 3 | $\\begin{bmatrix} A & B & C \\\\ 1 & -2 & 1 & (0,0) \\\\ 0 & 1 & 0 & (11,22) \\\\ 0 & 2 & -2 & (2,4) \\end{bmatrix}$ |
+| Add 2*equation 2 to equation 1 | $\\begin{bmatrix} A & B & C \\\\ 1 & 0 & 1 & (22,44) \\\\ 0 & 1 & 0 & (11,22) \\\\ 0 & 2 & -2 & (2,4) \\end{bmatrix}$ |
+| Multiply equation 3 by $\frac{1}{2}$ | $\\begin{bmatrix} A & B & C \\\\ 1 & 0 & 1 & (22,44) \\\\ 0 & 1 & 0 & (11,22) \\\\ 0 & 1 & -1 & (1,2) \\end{bmatrix}$ |
+| Subtract equation 2 from equaton 3 | $\\begin{bmatrix} A & B & C \\\\ 1 & 0 & 1 & (22,44) \\\\ 0 & 1 & 0 & (11,22) \\\\ 0 & 0 & -1 & (-10,-20) \\end{bmatrix}$ |
+| Multiply equation 3 by $-1$ | $\\begin{bmatrix} A & B & C \\\\ 1 & 0 & 1 & (22,44) \\\\ 0 & 1 & 0 & (11,22) \\\\ 0 & 0 & 1 & (10,20) \\end{bmatrix}$ |
+| Subtract equation 3 from equation 1 | $\\begin{bmatrix} A & B & C \\\\ 1 & 0 & 0 & (12,24) \\\\ 0 & 1 & 0 & (11,22) \\\\ 0 & 0 & 1 & (10,20) \\end{bmatrix}$ |
 
 And there we have it! Reading that you can see that A = (12,24), B = (11,22), and C = (10,20)!! How cool is that?!
 
