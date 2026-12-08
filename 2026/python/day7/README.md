@@ -53,10 +53,10 @@ A is +2,+4 from C
 B is at 11,22
 ```
 
-We can certainly figure it out ourselves (we know `A` is `2,4` away from `C` and `B` is between `A` and `C`, which means `B` is `1,2` away from `C...and `B` is `11,22`). So we know
-* `C=(10,20)`
-* `B=(11,22)`
-* `A=(12,24)`
+We can certainly figure it out ourselves (we know `A` is `2,4` away from `C` and `B` is between `A` and `C`, which means `B` is `1,2` away from `C`...and `B` is `11,22`). So we know
+* `C = (10,20)`
+* `B = (11,22)`
+* `A = (12,24)`
 
 Neat! The problem is, with the recursive method I wrote, it would never be able to resolve this because it's not "smart enough" to take multiple steps of reasoning to figure it out. Ok...so...what can we do?
 
