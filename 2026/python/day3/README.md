@@ -34,10 +34,10 @@ Example:
 #.#.#
 ```
 
-1. We have these 4 points to iterate over, in order: `(0,0), (0,4), (2,2), (2,4), (4,0), (4,2), (4,4)`
+1. We have these 7 points to iterate over, in order: `(0,0), (0,4), (2,2), (2,4), (4,0), (4,2), (4,4)`
 2. The first tree we see is `(0,0)` and we'll assume it's the top left corner.
 3. Check the rest of the `0`-row
-4. We find a tree at (0,4), so the distance between the two is 4. Now explicitly check if (0+4, 0+4) and (0, 0+4) are in our list. In this case, those are both in our list, and so we know this tree we're looking at is the top left corner of a square!
+4. We find a tree at `(0,4)`, so the distance between the two is 4. Now explicitly check if `(0+4, 0+4)` and `(0, 0+4)` are in our list. In this case, those are both in our list, and so we know this tree we're looking at is the top left corner of a square!
 5. There are no more trees in that row, so for that first point, it is the top left corner of EXACTLY ONE square.
 
 When we check the point at `(0,4)`, it ends up not finding a square, because there are no more trees in the same row after it...but it has already been counted as part of that first square. So that's exactly what we want!

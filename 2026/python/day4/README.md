@@ -10,7 +10,7 @@ $\Theta(n)$ where $n$ is the number of lines in the file.
 ### Part 1
 > _What is the total number of required instructions?_
 
-Wow...ok...this was extremely difficult to comprehend on my first reading. This is where the lack of sleep and late night really show the impact on me. My first thought through this was to take every permutation of every length of string of the colors and test them one at a time against each instruction and see if it matches.
+Wow...ok...this was extremely difficult to comprehend on my first reading. This is where the lack of sleep and late nights really show the impact on me. My first thought through this was to take every permutation of every length of string of the colors and test them one at a time against each instruction and see if it matches.
 
 So basically, do something like:
 

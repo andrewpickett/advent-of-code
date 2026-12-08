@@ -53,10 +53,10 @@ A is +2,+4 from C
 B is at 11,22
 ```
 
-We can certainly figure it out ourselves (we know A is 2,4 away from C and B is between A and C, which means B is 1,2 away from C...and B is 11,22). So we know
-* C=(10,20)
-* B=(11,22)
-* A=(12,24)
+We can certainly figure it out ourselves (we know `A` is `2,4` away from `C` and `B` is between `A` and `C`, which means `B` is `1,2` away from `C...and `B` is `11,22`). So we know
+* `C=(10,20)`
+* `B=(11,22)`
+* `A=(12,24)`
 
 Neat! The problem is, with the recursive method I wrote, it would never be able to resolve this because it's not "smart enough" to take multiple steps of reasoning to figure it out. Ok...so...what can we do?
 
@@ -79,9 +79,9 @@ Alright, dusting off the old brain-cells, I knew there was an algorithm with mat
 
 Basically, you can represent the equations as a matrix, and then reduce the matrix to row echelon form, which then gives you the values for each variable. You first have to write each equation with all of the variables on the left and the constant on the right. Using the example above, we can write the equations like this:
 ```text
-2B-A-C=0
-A-C=(2,4)
-B=(11,22)
+2B - A - C = 0
+A - C = (2,4)
+B = (11,22)
 ```
 Which we then write in matrix form as:
 
@@ -100,7 +100,7 @@ The basic gist of the algorithm is to reduce to row echelon form by performing s
 | Multiply equation 3 by $-1$ | $`\begin{bmatrix} A & B & C \\ 1 & 0 & 1 & (22,44) \\ 0 & 1 & 0 & (11,22) \\ 0 & 0 & 1 & (10,20) \end{bmatrix}`$ |
 | Subtract equation 3 from equation 1 | $`\begin{bmatrix} A & B & C \\ 1 & 0 & 0 & (12,24) \\ 0 & 1 & 0 & (11,22) \\ 0 & 0 & 1 & (10,20) \end{bmatrix}`$ |
 
-And there we have it! Reading that you can see that A = (12,24), B = (11,22), and C = (10,20)!! How cool is that?!
+And there we have it! Reading that you can see that `A = (12,24)`, `B = (11,22)`, and `C = (10,20)`!! How cool is that?!
 
 _*Side note:* Getting those matrices to show up in a table cell within the markdown took me almost as long as this entire puzzle...stupid formatting..._
 
