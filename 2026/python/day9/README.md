@@ -64,10 +64,10 @@ AT LEAST $\mathcal{O}(n^2)$...which I've had worse, but nothing on a 140x140 gri
 
 # Results
 
-|              | Exec. Time (ms) - Python 3.14 | Exec. Time (ms) - PyPy 3.11 |
+|              | Exec. Time (ms) - Python 3.14 | Exec. Time (ms) - PyPy 3.12 |
 |--------------|------------------------------:|----------------------------:|
-| **Get Data** |                        0.620 |                       TODO |
-| **Part One** |                         34.215 |                       TODO |
+| **Get Data** |                        0.390 |                       0.546 |
+| **Part One** |                         34.215 |                       35.297 |
 | **Part Two** |                         N/A |                       N/A |
 | **TOTAL**    |                     **N/A** |                   **N/A** |
 
