@@ -15,4 +15,4 @@ class TestMain(unittest.TestCase):
 		self.assertEqual(290521, part_one(get_data(self.sample_file)))
 
 	def test_part_two(self):
-		self.assertEqual(None, part_two(get_data(self.sample_file)))
+		self.assertEqual(662985, part_two(get_data(self.sample_file)))

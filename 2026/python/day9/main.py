@@ -107,7 +107,7 @@ def get_neighbors(g, current, visited):
 	return ret
 
 
-def main(f="sample.txt"):
+def main(f="input.txt"):
 	data = get_data_with_timer(get_data, f)
 	run_with_timer(part_one, data)
 	run_with_timer(part_two, data)
