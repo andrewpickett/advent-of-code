@@ -1,12 +1,12 @@
 import unittest
 
-from day1.main import part_one, part_two, get_data
+from day11.main import part_one, part_two, get_data
 
 
 class TestMain(unittest.TestCase):
 
 	def setUp(self):
-		self.sample_file = open("day1/sample.txt")
+		self.sample_file = open("day11/sample.txt")
 
 	def tearDown(self):
 		self.sample_file.close()
